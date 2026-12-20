@@ -1777,3 +1777,6 @@ body {
 #playground {
   scroll-margin-top: 80px;
 }
+.playground-feature + .playground-feature {
+  margin-top: 32px;
+}

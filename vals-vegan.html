@@ -1,0 +1,2578 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Val's Vegan Kitchen | Sylvia Tsai</title>
+
+  <link rel="stylesheet" href="case-study.css">
+  <link rel="stylesheet" href="vals-vegan.css">
+</head>
+
+<body class="vals-page">
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <header class="case-hero vals-hero" id="vals-top">
+
+      <nav class="case-nav">
+        <a href="index.html">← Back to Home</a>
+        <a href="index.html#works">All Projects ↗</a>
+      </nav>
+
+      <div class="case-hero-content">
+
+        <!-- HERO INTRODUCTION -->
+        <div class="vals-hero-intro">
+
+          <p class="case-label">
+            PRODUCT DESIGN · INVENTORY MANAGEMENT
+          </p>
+
+          <h1 class="vals-hero-title">
+            Designing for the work
+            <span>behind every meal.</span>
+          </h1>
+
+          <h2 class="vals-project-name">
+            Val's Vegan Kitchen
+          </h2>
+
+          <p class="case-description">
+            A mobile inventory management experience
+            designed to help restaurant staff find ingredients,
+            update stock, and make informed decisions
+            in a busy kitchen.
+          </p>
+
+          <a
+            href="https://urban-blue-69328274.figma.site/"
+            class="vals-prototype-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Explore Interactive Prototype ↗
+          </a>
+
+        </div>
+
+        <!-- HERO VISUAL -->
+        <div class="vals-hero-visual">
+
+          <div class="vals-visual-header">
+            <span>VAL'S VEGAN KITCHEN</span>
+            <span>EST. 2026</span>
+          </div>
+
+          <div class="vals-hero-mockups">
+
+            <div class="vals-phone-placeholder">
+              Dashboard
+            </div>
+
+            <div class="vals-phone-placeholder">
+              Item Details
+            </div>
+
+            <div class="vals-phone-placeholder">
+              Update Stock
+            </div>
+
+          </div>
+
+          <div class="vals-visual-footer">
+            <span>FIND.</span>
+            <span>UPDATE.</span>
+            <span>STAY INFORMED.</span>
+          </div>
+
+        </div>
+
+        <!-- PROJECT DETAILS -->
+        <div class="case-details">
+
+          <div>
+            <h3>Role</h3>
+            <p>UX/UI Design & Research</p>
+          </div>
+
+          <div>
+            <h3>Project Type</h3>
+            <p>UCSD · COGS 187A</p>
+          </div>
+
+          <div>
+            <h3>Focus</h3>
+            <p>Information Architecture & Usability</p>
+          </div>
+
+          <div>
+            <h3>Year</h3>
+            <p>2026</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </header>
+<!-- =================================
+     01. PROJECT OVERVIEW
+================================= -->
+
+<section class="case-section vals-overview" id="vals-overview">
+
+  <p class="section-number">
+    01 / Project Overview
+  </p>
+
+  <h2 class="vals-section-title">
+    There's more to a kitchen than
+    what ends up on the plate.
+  </h2>
+
+  <div class="vals-overview-grid">
+
+    <!-- LEFT: PROJECT BACKGROUND -->
+
+    <div class="vals-overview-story">
+
+      <h3>Behind the Kitchen</h3>
+
+      <p>
+        Behind every meal is a series of invisible workflows:
+        locating ingredients, monitoring stock levels, and
+        keeping inventory records up to date.
+      </p>
+
+      <p>
+        For Val's Vegan Kitchen, managing inventory across
+        multiple storage locations introduces another layer
+        of complexity to everyday restaurant operations.
+      </p>
+
+      <p>
+        As part of UCSD's Usability and Information
+        Architecture course, our team explored how a mobile
+        inventory management system could better support
+        restaurant staff in their daily work.
+      </p>
+
+      <!-- IMAGE PLACEHOLDER -->
+
+      <figure class="vals-context-image">
+
+        <div class="vals-image-placeholder">
+          Kitchen Context Image
+        </div>
+
+        <figcaption>
+          The everyday work behind restaurant operations.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+
+    <!-- RIGHT: DESIGN GOALS -->
+
+    <div class="vals-design-goals">
+
+      <p class="vals-goals-label">
+        WHAT WE WANTED TO ACHIEVE
+      </p>
+
+      <article class="vals-goal-item">
+
+        <span class="vals-goal-number">01</span>
+
+        <div>
+          <h3>Find with ease.</h3>
+
+          <p>
+            Locate ingredients across multiple storage
+            locations without unnecessary navigation.
+          </p>
+        </div>
+
+      </article>
+
+
+      <article class="vals-goal-item">
+
+        <span class="vals-goal-number">02</span>
+
+        <div>
+          <h3>Update with confidence.</h3>
+
+          <p>
+            Make stock changes with clear context,
+            intuitive interactions, and meaningful feedback.
+          </p>
+        </div>
+
+      </article>
+
+
+      <article class="vals-goal-item">
+
+        <span class="vals-goal-number">03</span>
+
+        <div>
+          <h3>Stay informed.</h3>
+
+          <p>
+            Understand inventory levels, recent changes,
+            and purchasing needs at a glance.
+          </p>
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+
+
+  <!-- DESIGN CHALLENGE -->
+
+  <div class="vals-challenge">
+
+    <p class="vals-challenge-label">
+      THE DESIGN CHALLENGE
+    </p>
+
+    <h3>
+      How might we make inventory management
+      fit into the rhythm of a busy kitchen?
+    </h3>
+
+  </div>
+
+</section>
+
+<!-- =================================
+     02. RESEARCH & DISCOVERY
+================================= -->
+
+<section class="case-section vals-research" id="vals-research">
+
+  <p class="section-number">
+    02 / Research & Discovery
+  </p>
+
+  <h2 class="vals-section-title">
+    Understanding the work
+    before designing the tool.
+  </h2>
+
+  <p class="vals-research-intro">
+    Before designing the interface, we needed to understand
+    how information should be organized, accessed, and updated
+    in a fast-paced kitchen environment.
+  </p>
+
+
+  <!-- INITIAL UNCERTAINTIES -->
+
+  <div class="vals-uncertainties">
+
+    <div class="vals-uncertainties-intro">
+
+      <p class="vals-research-label">
+        WHERE WE STARTED
+      </p>
+
+      <h3>What we didn't know yet.</h3>
+
+      <p>
+        The challenge wasn't simply about displaying
+        inventory information. It was about deciding
+        how to make that information useful for
+        different tasks and situations.
+      </p>
+
+      <p>
+        These initial questions helped us identify
+        assumptions that needed to be explored
+        throughout the design process.
+      </p>
+
+    </div>
+
+    <ol class="vals-research-questions">
+
+      <li>
+        <span>01</span>
+        <p>
+          How should staff navigate between inventory
+          items, food categories, and storage locations?
+        </p>
+      </li>
+
+      <li>
+        <span>02</span>
+        <p>
+          What information should be immediately visible
+          on the dashboard, and what should be available
+          on demand?
+        </p>
+      </li>
+
+      <li>
+        <span>03</span>
+        <p>
+          How can we highlight low-stock items without
+          overwhelming users with information?
+        </p>
+      </li>
+
+      <li>
+        <span>04</span>
+        <p>
+          How should quantities across multiple storage
+          locations be displayed and compared?
+        </p>
+      </li>
+
+      <li>
+        <span>05</span>
+        <p>
+          Should inventory updates, item management,
+          and location management be part of the same
+          workflow or separate experiences?
+        </p>
+      </li>
+
+    </ol>
+
+  </div>
+
+
+  <!-- COMPETITIVE ANALYSIS -->
+
+  <div class="vals-competitive">
+
+    <p class="vals-research-label">
+      COMPETITIVE ANALYSIS
+    </p>
+
+    <h3>Looking beyond inventory apps.</h3>
+
+    <p class="vals-competitive-intro">
+      We examined four existing digital experiences
+      across information architecture, interface design,
+      accessibility, and common user flows.
+      Rather than directly replicating their features,
+      we looked for design patterns that could inform
+      our inventory management experience.
+    </p>
+
+
+    <!-- COMPETITIVE ANALYSIS TABLE -->
+
+    <div class="vals-table-wrapper">
+
+      <table class="vals-competitive-table">
+
+        <thead>
+          <tr>
+            <th scope="col">Product</th>
+            <th scope="col">What We Observed</th>
+            <th scope="col">Design Implication</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <th scope="row">Porto's Bakery</th>
+
+            <td>
+              Engaging visual content, but dense layouts
+              could make information harder to scan.
+            </td>
+
+            <td>
+              Prioritize essential information and
+              avoid unnecessary visual clutter.
+            </td>
+          </tr>
+
+          <tr>
+            <th scope="row">Sephora</th>
+
+            <td>
+              Personalized recommendations and shortcuts
+              supported returning users.
+            </td>
+
+            <td>
+              Provide efficient access to frequently
+              performed inventory tasks.
+            </td>
+          </tr>
+
+          <tr>
+            <th scope="row">Din Tai Fung</th>
+
+            <td>
+              Category-based navigation helped organize
+              a large collection of menu items.
+            </td>
+
+            <td>
+              Group inventory into recognizable
+              and meaningful categories.
+            </td>
+          </tr>
+
+          <tr>
+            <th scope="row">HeyTea</th>
+
+            <td>
+              A clean interface and clear category
+              groupings supported easier browsing.
+            </td>
+
+            <td>
+              Use a focused visual hierarchy
+              to support quick information scanning.
+            </td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+
+    <!-- IMAGE PLACEHOLDER -->
+
+    <figure class="vals-competitive-figure">
+
+      <div class="vals-image-placeholder">
+        Full Competitive Analysis
+      </div>
+
+      <figcaption>
+        Comparative evaluation of four digital experiences,
+        examining navigation, interface design, accessibility,
+        and task completion.
+      </figcaption>
+
+    </figure>
+
+  </div>
+
+
+  <!-- RESEARCH TAKEAWAY -->
+
+  <div class="vals-research-takeaway">
+
+    <p class="vals-research-label">
+      WHAT WE TOOK AWAY
+    </p>
+
+    <h3>
+      Make important information visible.
+      Make everything else easy to find.
+    </h3>
+
+    <p>
+      These observations informed our decision to
+      prioritize critical inventory information,
+      establish clear categories, and provide direct
+      access to everyday tasks without introducing
+      unnecessary interaction complexity.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- =================================
+     03. INFORMATION ARCHITECTURE
+================================= -->
+
+<section class="case-section vals-architecture"
+         id="vals-architecture">
+
+  <p class="section-number">
+    03 / Information Architecture
+  </p>
+
+  <h2 class="vals-section-title">
+    From complex data to everyday decisions.
+  </h2>
+
+  <p class="vals-architecture-intro">
+    Before designing what users would see,
+    we needed to understand the information
+    behind each interaction. How should inventory
+    data be structured, connected, and presented
+    to support everyday kitchen operations?
+  </p>
+
+
+  <!-- A. DATA STRUCTURE -->
+
+  <div class="vals-architecture-block">
+
+    <p class="vals-architecture-label">
+      A / DATA STRUCTURE
+    </p>
+
+    <h3>Making sense of the inventory.</h3>
+
+    <div class="vals-data-description">
+
+      <p>
+        We began by organizing inventory information
+        in Google Sheets to better understand the
+        data our system needed to support.
+      </p>
+
+      <p>
+        Rather than treating ingredients as isolated
+        entries, we considered their relationships
+        with categories, storage locations, stock
+        quantities, and inventory activity.
+      </p>
+
+    </div>
+
+    <figure class="vals-architecture-figure">
+
+      <div class="vals-image-placeholder">
+        Google Sheets — Inventory Data Structure
+      </div>
+
+      <figcaption>
+        Exploring how inventory information could
+        be structured and connected within the system.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- DATA RELATIONSHIPS -->
+
+    <div class="vals-data-relationships">
+
+      <div class="vals-data-main">
+        <span>THE CENTRAL ENTITY</span>
+        <h4>Inventory Item</h4>
+      </div>
+
+      <div class="vals-data-fields">
+
+        <div>
+          <span>01</span>
+          <h4>Identity</h4>
+          <p>Item name and category</p>
+        </div>
+
+        <div>
+          <span>02</span>
+          <h4>Location</h4>
+          <p>Where the item is stored</p>
+        </div>
+
+        <div>
+          <span>03</span>
+          <h4>Quantity</h4>
+          <p>Current and ideal stock levels</p>
+        </div>
+
+        <div>
+          <span>04</span>
+          <h4>Activity</h4>
+          <p>Recent inventory changes</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- B. INFORMATION ARCHITECTURE -->
+
+  <div class="vals-architecture-block">
+
+    <p class="vals-architecture-label">
+      B / INFORMATION ARCHITECTURE
+    </p>
+
+    <h3>
+      Different paths, one connected system.
+    </h3>
+
+    <p class="vals-architecture-description">
+      Restaurant staff may approach the same
+      inventory task from different starting points.
+      Someone might know the ingredient they need,
+      while another person might only know where
+      it is stored.
+    </p>
+
+    <p class="vals-architecture-description">
+      Instead of relying on a single navigation path,
+      we explored a structure that allows users
+      to access inventory through search,
+      food categories, and storage locations.
+    </p>
+
+    <figure class="vals-architecture-figure">
+
+      <div class="vals-image-placeholder">
+        Information Architecture Diagram
+      </div>
+
+      <figcaption>
+        Organizing inventory information around
+        multiple entry points and interconnected
+        management tasks.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- DESIGN PRINCIPLE -->
+
+    <div class="vals-ia-principle">
+
+      <p>DESIGN PRINCIPLE</p>
+
+      <h4>
+        Users shouldn't have to think like
+        a database to find an ingredient.
+      </h4>
+
+    </div>
+
+  </div>
+
+
+  <!-- C. USER FLOWS -->
+
+  <div class="vals-architecture-block">
+
+    <p class="vals-architecture-label">
+      C / USER FLOWS
+    </p>
+
+    <h3>
+      Designing around real kitchen tasks.
+    </h3>
+
+    <p class="vals-architecture-description">
+      With the information structure in place,
+      we mapped out common inventory management
+      tasks to understand how users would move
+      through the experience.
+    </p>
+
+
+    <!-- WORKFLOW INDEX -->
+
+    <div class="vals-workflow-index">
+
+      <div class="vals-workflow-row">
+
+        <span>01</span>
+
+        <h4>Locate an ingredient</h4>
+
+        <p>
+          Find an inventory item through search,
+          categories, or storage locations.
+        </p>
+
+      </div>
+
+      <div class="vals-workflow-row">
+
+        <span>02</span>
+
+        <h4>Update stock quantities</h4>
+
+        <p>
+          Review existing inventory and record
+          changes to stock levels.
+        </p>
+
+      </div>
+
+      <div class="vals-workflow-row">
+
+        <span>03</span>
+
+        <h4>Transfer between locations</h4>
+
+        <p>
+          Move inventory between different
+          storage areas.
+        </p>
+
+      </div>
+
+      <div class="vals-workflow-row">
+
+        <span>04</span>
+
+        <h4>Review inventory activity</h4>
+
+        <p>
+          Understand what has changed through
+          previous inventory records.
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <!-- USER FLOW PLACEHOLDER -->
+
+    <figure class="vals-architecture-figure">
+
+      <div class="vals-image-placeholder">
+        User Flow Diagram
+      </div>
+
+      <figcaption>
+        Mapping key interactions before translating
+        them into interface designs.
+      </figcaption>
+
+    </figure>
+
+  </div>
+
+
+  <!-- TRANSITION -->
+
+  <div class="vals-architecture-transition">
+
+    <p>
+      Once we had a clearer understanding of the
+      relationships between data, navigation, and
+      user tasks, we began translating the system
+      into an interactive mobile experience.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- =================================
+     03. INFORMATION ARCHITECTURE
+================================= -->
+
+<section class="case-section vals-architecture"
+         id="vals-architecture">
+
+  <p class="section-number">
+    03 / Information Architecture
+  </p>
+
+  <h2 class="vals-section-title">
+    From complex data to everyday decisions.
+  </h2>
+
+  <p class="vals-architecture-intro">
+    Before designing what users would see,
+    we needed to understand the information
+    behind each interaction. How should inventory
+    data be structured, connected, and presented
+    to support everyday kitchen operations?
+  </p>
+
+
+  <!-- A. DATA STRUCTURE -->
+
+  <div class="vals-architecture-block">
+
+    <p class="vals-architecture-label">
+      A / DATA STRUCTURE
+    </p>
+
+    <h3>Making sense of the inventory.</h3>
+
+    <div class="vals-data-description">
+
+      <p>
+        We began by organizing inventory information
+        in Google Sheets to better understand the
+        data our system needed to support.
+      </p>
+
+      <p>
+        Rather than treating ingredients as isolated
+        entries, we considered their relationships
+        with categories, storage locations, stock
+        quantities, and inventory activity.
+      </p>
+
+    </div>
+
+    <figure class="vals-architecture-figure">
+
+      <div class="vals-image-placeholder">
+        Google Sheets — Inventory Data Structure
+      </div>
+
+      <figcaption>
+        Exploring how inventory information could
+        be structured and connected within the system.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- DATA RELATIONSHIPS -->
+
+    <div class="vals-data-relationships">
+
+      <div class="vals-data-main">
+        <span>THE CENTRAL ENTITY</span>
+        <h4>Inventory Item</h4>
+      </div>
+
+      <div class="vals-data-fields">
+
+        <div>
+          <span>01</span>
+          <h4>Identity</h4>
+          <p>Item name and category</p>
+        </div>
+
+        <div>
+          <span>02</span>
+          <h4>Location</h4>
+          <p>Where the item is stored</p>
+        </div>
+
+        <div>
+          <span>03</span>
+          <h4>Quantity</h4>
+          <p>Current and ideal stock levels</p>
+        </div>
+
+        <div>
+          <span>04</span>
+          <h4>Activity</h4>
+          <p>Recent inventory changes</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- B. INFORMATION ARCHITECTURE -->
+
+  <div class="vals-architecture-block">
+
+    <p class="vals-architecture-label">
+      B / INFORMATION ARCHITECTURE
+    </p>
+
+    <h3>
+      Different paths, one connected system.
+    </h3>
+
+    <p class="vals-architecture-description">
+      Restaurant staff may approach the same
+      inventory task from different starting points.
+      Someone might know the ingredient they need,
+      while another person might only know where
+      it is stored.
+    </p>
+
+    <p class="vals-architecture-description">
+      Instead of relying on a single navigation path,
+      we explored a structure that allows users
+      to access inventory through search,
+      food categories, and storage locations.
+    </p>
+
+    <figure class="vals-architecture-figure">
+
+      <div class="vals-image-placeholder">
+        Information Architecture Diagram
+      </div>
+
+      <figcaption>
+        Organizing inventory information around
+        multiple entry points and interconnected
+        management tasks.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- DESIGN PRINCIPLE -->
+
+    <div class="vals-ia-principle">
+
+      <p>DESIGN PRINCIPLE</p>
+
+      <h4>
+        Users shouldn't have to think like
+        a database to find an ingredient.
+      </h4>
+
+    </div>
+
+  </div>
+
+
+  <!-- C. USER FLOWS -->
+
+  <div class="vals-architecture-block">
+
+    <p class="vals-architecture-label">
+      C / USER FLOWS
+    </p>
+
+    <h3>
+      Designing around real kitchen tasks.
+    </h3>
+
+    <p class="vals-architecture-description">
+      With the information structure in place,
+      we mapped out common inventory management
+      tasks to understand how users would move
+      through the experience.
+    </p>
+
+
+    <!-- WORKFLOW INDEX -->
+
+    <div class="vals-workflow-index">
+
+      <div class="vals-workflow-row">
+
+        <span>01</span>
+
+        <h4>Locate an ingredient</h4>
+
+        <p>
+          Find an inventory item through search,
+          categories, or storage locations.
+        </p>
+
+      </div>
+
+      <div class="vals-workflow-row">
+
+        <span>02</span>
+
+        <h4>Update stock quantities</h4>
+
+        <p>
+          Review existing inventory and record
+          changes to stock levels.
+        </p>
+
+      </div>
+
+      <div class="vals-workflow-row">
+
+        <span>03</span>
+
+        <h4>Transfer between locations</h4>
+
+        <p>
+          Move inventory between different
+          storage areas.
+        </p>
+
+      </div>
+
+      <div class="vals-workflow-row">
+
+        <span>04</span>
+
+        <h4>Review inventory activity</h4>
+
+        <p>
+          Understand what has changed through
+          previous inventory records.
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <!-- USER FLOW PLACEHOLDER -->
+
+    <figure class="vals-architecture-figure">
+
+      <div class="vals-image-placeholder">
+        User Flow Diagram
+      </div>
+
+      <figcaption>
+        Mapping key interactions before translating
+        them into interface designs.
+      </figcaption>
+
+    </figure>
+
+  </div>
+
+
+  <!-- TRANSITION -->
+
+  <div class="vals-architecture-transition">
+
+    <p>
+      Once we had a clearer understanding of the
+      relationships between data, navigation, and
+      user tasks, we began translating the system
+      into an interactive mobile experience.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- =================================
+     04. INITIAL DESIGN
+================================= -->
+
+<section class="case-section vals-initial-design"
+         id="vals-initial-design">
+
+  <p class="section-number">
+    04 / Initial Design
+  </p>
+
+  <h2 class="vals-section-title">
+    Turning structure into an experience.
+  </h2>
+
+  <p class="vals-initial-intro">
+    With the information architecture in place,
+    we developed our first interactive prototype,
+    bringing inventory information and everyday
+    management tasks together into a mobile experience.
+  </p>
+
+
+  <!-- INITIAL PROTOTYPE SHOWCASE -->
+
+  <figure class="vals-initial-figure">
+
+    <div class="vals-initial-showcase">
+
+      <div class="vals-showcase-heading">
+
+        <span>THE FIRST PROTOTYPE</span>
+        <span>VERSION 01</span>
+
+      </div>
+
+      <div class="vals-initial-screens">
+
+        <!-- SCREEN 01 -->
+
+        <div class="vals-initial-screen">
+
+          <div class="vals-initial-phone">
+            Dashboard UI
+          </div>
+
+          <p>01 / Dashboard</p>
+
+        </div>
+
+
+        <!-- SCREEN 02 -->
+
+        <div class="vals-initial-screen">
+
+          <div class="vals-initial-phone">
+            Locations UI
+          </div>
+
+          <p>02 / Locations</p>
+
+        </div>
+
+
+        <!-- SCREEN 03 -->
+
+        <div class="vals-initial-screen">
+
+          <div class="vals-initial-phone">
+            Item Details UI
+          </div>
+
+          <p>03 / Item Details</p>
+
+        </div>
+
+
+        <!-- SCREEN 04 -->
+
+        <div class="vals-initial-screen">
+
+          <div class="vals-initial-phone">
+            Update Inventory UI
+          </div>
+
+          <p>04 / Update Inventory</p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <figcaption>
+      Initial interface concepts before usability testing,
+      including the dashboard, storage locations,
+      item details, and inventory update workflow.
+    </figcaption>
+
+  </figure>
+
+
+  <!-- INITIAL DESIGN DECISIONS -->
+
+  <div class="vals-initial-decisions">
+
+    <p class="vals-initial-label">
+      EARLY DESIGN DECISIONS
+    </p>
+
+    <h3>
+      The thinking behind our first design.
+    </h3>
+
+
+    <article class="vals-initial-decision">
+
+      <span class="vals-decision-number">
+        01
+      </span>
+
+      <h4>Prioritize what matters.</h4>
+
+      <div>
+
+        <p>
+          We designed the dashboard to provide an
+          immediate overview of inventory status,
+          highlighting low-stock items, recent updates,
+          and storage locations.
+        </p>
+
+        <p>
+          The intention was to help staff identify
+          information that needed their attention
+          without navigating through multiple pages.
+        </p>
+
+      </div>
+
+    </article>
+
+
+    <article class="vals-initial-decision">
+
+      <span class="vals-decision-number">
+        02
+      </span>
+
+      <h4>Support multiple entry points.</h4>
+
+      <div>
+
+        <p>
+          Rather than requiring users to follow
+          a single navigation path, we allowed them
+          to access inventory through search,
+          categories, and storage locations.
+        </p>
+
+        <p>
+          The item details page brought relevant
+          information together, including stock
+          quantities, storage locations, and
+          recent inventory activity.
+        </p>
+
+      </div>
+
+    </article>
+
+
+    <article class="vals-initial-decision">
+
+      <span class="vals-decision-number">
+        03
+      </span>
+
+      <h4>Keep routine actions simple.</h4>
+
+      <div>
+
+        <p>
+          We used familiar plus and minus controls
+          to help users adjust stock quantities
+          directly within the inventory update workflow.
+        </p>
+
+        <p>
+          An optional notes field allowed staff
+          to record additional information
+          about each inventory change.
+        </p>
+
+      </div>
+
+    </article>
+
+  </div>
+
+
+  <!-- TRANSITION TO USABILITY TESTING -->
+
+  <div class="vals-initial-transition">
+
+    <p class="vals-initial-label">
+      BUT WOULD IT WORK IN PRACTICE?
+    </p>
+
+    <h3>
+      A workflow that makes sense to us
+      might not make sense to the people using it.
+    </h3>
+
+    <p>
+      Although our initial prototype addressed
+      the functional requirements of inventory management,
+      we still needed to understand whether the
+      interactions were intuitive, efficient, and clear
+      to restaurant staff.
+    </p>
+
+    <p>
+      Our next step was to put these assumptions
+      to the test.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- =================================
+     05. USABILITY TESTING & ITERATION
+================================= -->
+
+<section class="case-section vals-testing"
+         id="vals-testing">
+
+  <p class="section-number">
+    05 / Usability Testing & Iteration
+  </p>
+
+  <h2 class="vals-section-title">
+    Completing a task doesn't always
+    mean understanding it.
+  </h2>
+
+    <p class="vals-testing-intro">
+    With our initial prototype in place, we conducted
+    scenario-based usability testing during class.
+    Students from other project groups interacted
+    with our prototype and completed tasks based
+    on everyday restaurant inventory workflows.
+
+    This allowed us to identify usability issues,
+    evaluate our design assumptions, and explore
+    opportunities for improvement.
+    </p>
+
+
+  <!-- A. TESTING METHODOLOGY -->
+
+  <div class="vals-testing-method">
+
+    <p class="vals-testing-label">
+      A / TESTING METHODOLOGY
+    </p>
+
+    <div class="vals-method-grid">
+
+      <div class="vals-method-column">
+
+        <span>METHOD</span>
+
+        <h3>Think Aloud</h3>
+
+        <p>
+          Following Steve Krug's Think Aloud approach,
+          participants were encouraged to verbalize
+          their thoughts while interacting with
+          the prototype.
+        </p>
+
+        <p>
+          This helped us identify not only whether
+          users could complete a task, but also where
+          they hesitated, became confused, or formed
+          unexpected interpretations.
+        </p>
+
+      </div>
+
+        <div class="vals-method-column">
+
+        <span>PARTICIPANTS</span>
+
+        <h3>Cross-Team Peer Testing</h3>
+
+        <p>
+            Participants were students from different
+            project groups in our Usability and
+            Information Architecture course.
+        </p>
+
+        <p>
+            Using predefined restaurant inventory
+            scenarios, they explored our prototype
+            from the perspective of its intended users.
+        </p>
+
+        <p>
+            Testing with peers outside our design team
+            helped us identify usability issues that
+            we had overlooked during development.
+        </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- TESTING TASKS -->
+
+    <div class="vals-test-tasks">
+
+      <h3>What participants were asked to do.</h3>
+
+      <ol>
+
+        <li>
+          <span>01</span>
+          Update inventory quantities.
+        </li>
+
+        <li>
+          <span>02</span>
+          Conduct an inventory audit.
+        </li>
+
+        <li>
+          <span>03</span>
+          Transfer items between storage locations.
+        </li>
+
+        <li>
+          <span>04</span>
+          Review previous inventory activity.
+        </li>
+
+      </ol>
+
+    </div>
+
+
+    <!-- TESTING DOCUMENTATION -->
+
+    <figure class="vals-testing-figure">
+
+      <div class="vals-image-placeholder">
+        Usability Testing Documentation
+      </div>
+
+      <figcaption>
+        Task scenarios, observations, and feedback
+        collected during usability testing.
+      </figcaption>
+
+    </figure>
+
+  </div>
+
+
+  <!-- B. KEY FINDINGS -->
+
+  <div class="vals-testing-findings">
+
+    <p class="vals-testing-label">
+      B / KEY FINDINGS
+    </p>
+
+    <h3>What we discovered.</h3>
+
+    <p class="vals-testing-description">
+      Although participants appreciated the familiar
+      quantity controls, testing revealed several areas
+      where the experience did not fully match
+      their expectations.
+    </p>
+
+
+    <article class="vals-finding-row">
+
+      <span class="vals-finding-number">01</span>
+
+      <h4>Ambiguous terminology</h4>
+
+      <p>
+        Participants were unsure whether
+        "Update Inventory" referred to recording
+        a delivery, ingredient usage, a transfer,
+        or a manual stock adjustment.
+      </p>
+
+    </article>
+
+
+    <article class="vals-finding-row">
+
+      <span class="vals-finding-number">02</span>
+
+      <h4>Limited inventory visibility</h4>
+
+      <p>
+        Reviewing inventory quantities across
+        multiple storage locations was not as
+        straightforward as users expected.
+      </p>
+
+    </article>
+
+
+    <article class="vals-finding-row">
+
+      <span class="vals-finding-number">03</span>
+
+      <h4>Transfer workflow friction</h4>
+
+      <p>
+        The process of transferring items
+        between storage locations introduced
+        additional interaction complexity.
+      </p>
+
+    </article>
+
+
+    <article class="vals-finding-row">
+
+      <span class="vals-finding-number">04</span>
+
+      <h4>Need for clearer feedback</h4>
+
+      <p>
+        Users appreciated the plus and minus controls,
+        but wanted greater transparency about
+        what information was being recorded
+        when inventory changed.
+      </p>
+
+    </article>
+
+  </div>
+
+
+  <!-- KEY INSIGHT -->
+
+  <div class="vals-testing-insight">
+
+    <p>THE KEY INSIGHT</p>
+
+    <h3>
+      The problem wasn't changing the quantity.
+      It was understanding what the change meant.
+    </h3>
+
+    <div class="vals-insight-explanation">
+
+      <p>
+        Participants could generally complete
+        inventory updates, but several hesitated
+        because they were unsure about the purpose
+        of the action and what information
+        should be documented.
+      </p>
+
+      <p>
+        This matters because inventory records
+        are shared across restaurant staff.
+        A quantity change without sufficient context
+        makes it harder for others to understand
+        what happened and investigate discrepancies.
+      </p>
+
+    </div>
+
+  </div>
+
+
+  <!-- C. REDESIGN EXPLORATION -->
+
+  <div class="vals-redesign">
+
+    <p class="vals-testing-label">
+      C / COMPONENT REDESIGN
+    </p>
+
+    <h3>
+      Three versions.
+      One evolving understanding.
+    </h3>
+
+    <p class="vals-testing-description">
+      We focused on the inventory update workflow,
+      exploring whether clearer terminology alone
+      could resolve the confusion or whether the
+      interaction itself needed to change.
+    </p>
+
+
+    <!-- SIDE-BY-SIDE COMPARISON -->
+
+    <div class="vals-redesign-comparison">
+
+
+      <!-- ORIGINAL DESIGN -->
+
+      <article class="vals-redesign-version">
+
+        <div class="vals-version-heading">
+
+          <span>VERSION 01</span>
+
+          <h4>Original Design</h4>
+
+        </div>
+
+        <div class="vals-redesign-phone">
+          Original Update Inventory UI
+        </div>
+
+        <div class="vals-version-copy">
+
+          <p class="vals-version-label">
+            THE ORIGINAL APPROACH
+          </p>
+
+          <h5>Update Inventory</h5>
+
+          <p>
+            Users could adjust stock quantities
+            and optionally enter additional notes.
+          </p>
+
+          <div class="vals-version-annotation">
+
+            <span>LIMITATION</span>
+
+            <p>
+              The action label was broad, and the
+              optional notes field did not clarify
+              what information should be recorded.
+            </p>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <!-- REDESIGN A -->
+
+      <article class="vals-redesign-version">
+
+        <div class="vals-version-heading">
+
+          <span>VERSION 02</span>
+
+          <h4>Redesign A</h4>
+
+        </div>
+
+        <div class="vals-redesign-phone">
+          Redesign A UI
+        </div>
+
+        <div class="vals-version-copy">
+
+          <p class="vals-version-label">
+            CLEARER TERMINOLOGY
+          </p>
+
+          <h5>Update Stock</h5>
+
+          <p>
+            We replaced "Update Inventory" with
+            a more specific action label to
+            communicate that users were modifying
+            stock quantities.
+          </p>
+
+          <div class="vals-version-annotation">
+
+            <span>WHAT STILL DIDN'T WORK</span>
+
+            <p>
+              The wording was clearer, but participants
+              remained uncertain about what information
+              was recorded beyond the quantity change.
+            </p>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <!-- REDESIGN B -->
+
+      <article class="vals-redesign-version">
+
+        <div class="vals-version-heading">
+
+          <span>VERSION 03</span>
+
+          <h4>Redesign B</h4>
+
+        </div>
+
+        <div class="vals-redesign-phone">
+          Redesign B UI
+        </div>
+
+        <div class="vals-version-copy">
+
+          <p class="vals-version-label">
+            CLEARER CONTEXT
+          </p>
+
+          <h5>Update Reason (Required)</h5>
+
+          <p>
+            We replaced the optional notes field
+            with a required update reason and added
+            examples to guide users in documenting
+            inventory changes.
+          </p>
+
+          <div class="vals-version-annotation">
+
+            <span>WHY WE CHOSE THIS DIRECTION</span>
+
+            <p>
+              The interaction now communicates
+              not only what is changing, but also
+              why the change is being made.
+            </p>
+
+          </div>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+
+
+  <!-- D. DESIGN TRADE-OFF -->
+
+  <div class="vals-redesign-tradeoff">
+
+    <p class="vals-testing-label">
+      D / DESIGN TRADE-OFF
+    </p>
+
+    <h3>
+      Is one extra step worth the effort?
+    </h3>
+
+    <p class="vals-testing-description">
+      Requiring a reason introduces additional input
+      into a task that should ideally be quick.
+      In a busy restaurant, every extra interaction
+      needs to serve a meaningful purpose.
+    </p>
+
+
+    <div class="vals-tradeoff-grid">
+
+      <div class="vals-tradeoff-column">
+
+        <span>WHAT WE ADD</span>
+
+        <h4>A small amount of friction.</h4>
+
+        <p>
+          Staff need to provide a reason
+          before completing an inventory update.
+        </p>
+
+      </div>
+
+      <div class="vals-tradeoff-column">
+
+        <span>WHAT WE AIM TO GAIN</span>
+
+        <h4>More meaningful records.</h4>
+
+        <ul>
+          <li>Clearer context behind stock changes.</li>
+          <li>More consistent documentation.</li>
+          <li>Better visibility for other staff members.</li>
+          <li>More informative inventory audits.</li>
+        </ul>
+
+      </div>
+
+    </div>
+
+
+    <div class="vals-testing-conclusion">
+
+    <h4>
+        Clarity is more than choosing
+        the right words.
+    </h4>
+
+    <p>
+        This iteration showed us that improving
+        terminology can help users understand an action,
+        but meaningful interaction design also needs
+        to communicate what happens as a result
+        of that action.
+    </p>
+
+    <p class="vals-testing-label">
+        RESEARCH LIMITATIONS
+    </p>
+
+    <p>
+        Our usability testing was conducted with
+        classmates rather than restaurant professionals.
+        While their feedback helped uncover navigation
+        and interaction issues, it may not fully reflect
+        the demands of a real kitchen environment.
+    </p>
+
+    <p>
+        Future testing with kitchen staff and restaurant
+        managers would help us evaluate whether the
+        redesigned workflow supports their actual needs
+        without disrupting daily operations.
+    </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- =================================
+     06. FINAL SOLUTION
+================================= -->
+
+<section class="case-section vals-final"
+         id="vals-final">
+
+  <p class="section-number">
+    06 / Final Solution
+  </p>
+
+  <h2 class="vals-section-title">
+    From morning deliveries
+    to weekly purchasing.
+  </h2>
+
+  <p class="vals-final-intro">
+    Our final prototype brings inventory information,
+    stock management, and purchasing needs together
+    into a connected mobile experience designed
+    around everyday restaurant workflows.
+  </p>
+
+  <p class="vals-final-intro">
+    The following scenarios illustrate how the
+    experience could support different responsibilities
+    within a restaurant.
+  </p>
+
+
+  <!-- =================================
+       SCENARIO 01
+       MORNING DELIVERY
+  ================================== -->
+
+  <article class="vals-scenario vals-scenario-delivery">
+
+    <div class="vals-scenario-meta">
+
+      <span>SCENARIO 01 / KITCHEN STAFF</span>
+      <span>08:00 AM</span>
+
+    </div>
+
+    <h3>A fresh delivery has arrived.</h3>
+
+    <p class="vals-scenario-context">
+      A kitchen staff member receives a morning
+      delivery of cherry tomatoes and needs to
+      update the inventory before lunch service begins.
+    </p>
+
+
+    <!-- WORKFLOW SHOWCASE -->
+
+    <figure class="vals-scenario-figure">
+
+      <div class="vals-delivery-showcase">
+
+        <div class="vals-scenario-screens">
+
+
+          <!-- STEP 01 -->
+
+          <div class="vals-scenario-screen">
+
+            <div class="vals-final-phone">
+              Search / Inventory List UI
+            </div>
+
+            <div class="vals-screen-label">
+
+              <span>01</span>
+              <h4>Find the item.</h4>
+
+            </div>
+
+          </div>
+
+
+          <span class="vals-flow-arrow"
+                aria-hidden="true">
+            →
+          </span>
+
+
+          <!-- STEP 02 -->
+
+          <div class="vals-scenario-screen">
+
+            <div class="vals-final-phone">
+              Cherry Tomatoes Details UI
+            </div>
+
+            <div class="vals-screen-label">
+
+              <span>02</span>
+              <h4>Review stock.</h4>
+
+            </div>
+
+          </div>
+
+
+          <span class="vals-flow-arrow"
+                aria-hidden="true">
+            →
+          </span>
+
+
+          <!-- STEP 03 -->
+
+          <div class="vals-scenario-screen">
+
+            <div class="vals-final-phone">
+              Final Update Stock UI
+            </div>
+
+            <div class="vals-screen-label">
+
+              <span>03</span>
+              <h4>Update stock.</h4>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <figcaption>
+        A proposed workflow for recording incoming
+        inventory and documenting the reason for
+        a stock change.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- WORKFLOW EXPLANATION -->
+
+    <div class="vals-scenario-explanation">
+
+      <div class="vals-explanation-row">
+
+        <span>01</span>
+
+        <h4>Find the item.</h4>
+
+        <p>
+          Staff can locate cherry tomatoes through
+          search or by browsing the inventory.
+          Multiple navigation paths accommodate
+          different starting points.
+        </p>
+
+      </div>
+
+
+      <div class="vals-explanation-row">
+
+        <span>02</span>
+
+        <h4>Review existing inventory.</h4>
+
+        <p>
+          The item details page brings together
+          current quantities, ideal stock levels,
+          storage locations, and recent updates.
+          Staff can review the existing inventory
+          before making changes.
+        </p>
+
+      </div>
+
+
+      <div class="vals-explanation-row">
+
+        <span>03</span>
+
+        <h4>Record the delivery.</h4>
+
+        <p>
+          Staff select a storage location,
+          adjust the quantity, and provide
+          an update reason, such as
+          "Morning Delivery."
+          The additional context helps make
+          inventory changes easier to understand
+          during future review.
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <!-- FEATURE SPOTLIGHT -->
+
+    <div class="vals-delivery-spotlight">
+
+      <div class="vals-spotlight-copy">
+
+        <p class="vals-final-label">
+          DESIGN DETAIL
+        </p>
+
+        <h4>
+          Record what changed,
+          and why.
+        </h4>
+
+        <p>
+          A quantity alone does not explain
+          why inventory has changed.
+          The redesigned update workflow
+          connects each stock adjustment
+          with additional context.
+        </p>
+
+        <p>
+          This design aims to support more
+          consistent documentation and help
+          staff understand previous inventory
+          activity.
+        </p>
+
+      </div>
+
+      <figure class="vals-spotlight-figure">
+
+        <div class="vals-image-placeholder">
+          Update Reason Component Close-up
+        </div>
+
+        <figcaption>
+          Required update reason with contextual
+          examples to guide user input.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+  </article>
+
+
+  <!-- =================================
+       SCENARIO 02
+       WEEKLY PURCHASING
+  ================================== -->
+
+  <article class="vals-scenario vals-scenario-purchasing">
+
+    <div class="vals-scenario-meta">
+
+      <span>SCENARIO 02 / RESTAURANT MANAGER</span>
+      <span>WEEKLY REVIEW</span>
+
+    </div>
+
+    <h3>Time to restock the kitchen.</h3>
+
+    <p class="vals-scenario-context">
+      A restaurant manager is preparing a weekly
+      purchasing order and needs to identify
+      which ingredients are running low and
+      how much needs to be reordered.
+    </p>
+
+
+    <!-- FEATURE 01: DASHBOARD -->
+
+    <div class="vals-purchasing-feature">
+
+      <figure class="vals-purchasing-figure">
+
+        <div class="vals-purchasing-visual">
+
+          <div class="vals-final-phone">
+            Final Dashboard UI
+          </div>
+
+        </div>
+
+        <figcaption>
+          Dashboard overview with inventory status
+          and low-stock alerts.
+        </figcaption>
+
+      </figure>
+
+
+      <div class="vals-purchasing-copy">
+
+        <p class="vals-final-label">
+          01 / IDENTIFY PRIORITIES
+        </p>
+
+        <h4>
+          Know what's running low.
+        </h4>
+
+        <p>
+          The dashboard highlights total inventory,
+          low-stock items, and out-of-stock items,
+          providing an overview without requiring
+          managers to check every ingredient individually.
+        </p>
+
+        <p>
+          By surfacing inventory alerts directly
+          on the home screen, the design aims
+          to help managers prioritize items
+          that need their attention.
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <!-- FEATURE 02: ITEM DETAILS -->
+
+    <div class="vals-purchasing-feature
+                vals-purchasing-feature-reverse">
+
+      <figure class="vals-purchasing-figure">
+
+        <div class="vals-purchasing-visual">
+
+          <div class="vals-final-phone">
+            Final Item Details UI
+          </div>
+
+        </div>
+
+        <figcaption>
+          Item-level inventory information and
+          purchasing requirements.
+        </figcaption>
+
+      </figure>
+
+
+      <div class="vals-purchasing-copy">
+
+        <p class="vals-final-label">
+          02 / UNDERSTAND PURCHASING NEEDS
+        </p>
+
+        <h4>
+          From inventory numbers
+          to actionable information.
+        </h4>
+
+        <p>
+          Rather than presenting stock quantities
+          in isolation, the item details page
+          compares current inventory with
+          the desired stock level.
+        </p>
+
+        <p>
+          The "Need to Buy" indicator calculates
+          the additional quantity required to
+          reach the ideal stock level, helping
+          managers determine purchasing needs.
+        </p>
+
+
+        <!-- ILLUSTRATIVE CALCULATION -->
+
+        <div class="vals-stock-calculation">
+
+          <p class="vals-calculation-label">
+            AN ILLUSTRATIVE EXAMPLE
+          </p>
+
+          <div class="vals-calculation-formula">
+
+            <div>
+              <strong>20</strong>
+              <span>Ideal Stock</span>
+            </div>
+
+            <span class="vals-calculation-symbol">
+              −
+            </span>
+
+            <div>
+              <strong>8</strong>
+              <span>Current Stock</span>
+            </div>
+
+            <span class="vals-calculation-symbol">
+              =
+            </span>
+
+            <div class="vals-calculation-result">
+              <strong>12</strong>
+              <span>Need to Buy</span>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </article>
+
+
+  <!-- =================================
+       FINAL DESIGN SUMMARY
+  ================================== -->
+
+  <div class="vals-final-summary">
+
+    <p class="vals-final-label">
+      THE INTENDED EXPERIENCE
+    </p>
+
+    <h3>
+      Less time interpreting information.
+      More clarity in everyday decisions.
+    </h3>
+
+    <p>
+      By connecting inventory visibility,
+      stock management, and purchasing needs,
+      our final design aims to support both
+      routine kitchen tasks and broader
+      restaurant management decisions.
+    </p>
+
+    <a
+      href="https://urban-blue-69328274.figma.site/"
+      class="vals-prototype-link"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Explore Interactive Prototype ↗
+    </a>
+
+  </div>
+
+</section>
+
+<!-- =================================
+     07. REFLECTION & NEXT STEPS
+================================= -->
+
+<section class="case-section vals-reflection"
+         id="vals-reflection">
+
+  <p class="section-number">
+    07 / Reflection & Next Steps
+  </p>
+
+  <h2 class="vals-section-title">
+    Good design goes beyond the interface.
+  </h2>
+
+  <p class="vals-reflection-intro">
+    This project challenged me to think beyond
+    individual screens and consider how information,
+    interactions, and people connect within
+    a larger system.
+  </p>
+
+  <p class="vals-reflection-intro">
+    Designing an inventory management experience
+    was not simply about making information look
+    organized. It was about understanding how
+    that information could support people's work
+    and decisions.
+  </p>
+
+
+  <!-- PERSONAL LEARNINGS -->
+
+  <div class="vals-learnings">
+
+    <div class="vals-learnings-heading">
+
+      <p class="vals-reflection-label">
+        PERSONAL TAKEAWAYS
+      </p>
+
+      <h3>What I learned.</h3>
+
+    </div>
+
+
+    <div class="vals-learnings-content">
+
+      <article class="vals-learning-item">
+
+        <h4>
+          Designing the structure before the screens.
+        </h4>
+
+        <p>
+          Working with inventory data and information
+          architecture helped me understand how
+          much of the user experience is shaped
+          before visual design even begins.
+        </p>
+
+        <p>
+          The relationships between items,
+          storage locations, and inventory activity
+          influenced how users could navigate
+          and interact with the entire system.
+        </p>
+
+      </article>
+
+
+      <article class="vals-learning-item">
+
+        <h4>
+          Questioning what feels intuitive.
+        </h4>
+
+        <p>
+          During usability testing, I realized
+          that an interaction that seemed
+          straightforward to our team could
+          still create uncertainty for someone
+          encountering it for the first time.
+        </p>
+
+        <p>
+          Observing how participants interpreted
+          an action was just as valuable as
+          observing whether they could complete it.
+        </p>
+
+      </article>
+
+
+      <article class="vals-learning-item">
+
+        <h4>
+          Balancing speed and accountability.
+        </h4>
+
+        <p>
+          I initially associated usability with
+          minimizing the number of steps required
+          to complete a task.
+        </p>
+
+        <p>
+          Exploring the inventory update workflow
+          helped me recognize that an additional
+          interaction can serve a meaningful purpose
+          when it provides useful context for
+          other people within the system.
+        </p>
+
+      </article>
+
+    </div>
+
+  </div>
+
+
+  <!-- LIMITATIONS -->
+
+  <div class="vals-reflection-limitations">
+
+    <p class="vals-reflection-label">
+      ACKNOWLEDGING THE LIMITATIONS
+    </p>
+
+    <h3>What we still don't know.</h3>
+
+    <p>
+      Our usability testing was conducted in class
+      with students from other project groups,
+      rather than restaurant professionals.
+      Although this helped us identify interaction
+      and navigation issues, it could not fully
+      capture the pressures, interruptions, and
+      responsibilities of a real kitchen environment.
+    </p>
+
+    <p>
+      The final design remains an interactive prototype.
+      Its impact on operational efficiency, inventory
+      accuracy, and purchasing decisions would need
+      to be evaluated through further testing.
+    </p>
+
+  </div>
+
+
+  <!-- FUTURE DIRECTIONS -->
+
+  <div class="vals-future">
+
+    <p class="vals-reflection-label">
+      IF WE HAD MORE TIME
+    </p>
+
+    <h3>
+      Where I would take this next.
+    </h3>
+
+
+    <article class="vals-future-item">
+
+      <span>01</span>
+
+      <h4>Validate in real kitchens.</h4>
+
+      <p>
+        Conduct contextual research and usability
+        testing with restaurant staff and managers
+        to understand how the experience fits
+        into their actual working routines.
+      </p>
+
+    </article>
+
+
+    <article class="vals-future-item">
+
+      <span>02</span>
+
+      <h4>Explore role-based experiences.</h4>
+
+      <p>
+        Investigate how the interface could
+        accommodate different responsibilities,
+        from quick stock updates for kitchen staff
+        to reporting and purchasing tools for managers.
+      </p>
+
+    </article>
+
+
+    <article class="vals-future-item">
+
+      <span>03</span>
+
+      <h4>Reduce repetitive input.</h4>
+
+      <p>
+        Explore predefined update reasons,
+        barcode scanning, and other interaction
+        shortcuts that could simplify repetitive
+        inventory tasks while maintaining
+        informative records.
+      </p>
+
+    </article>
+
+
+    <article class="vals-future-item">
+
+      <span>04</span>
+
+      <h4>
+        Support proactive inventory management.
+      </h4>
+
+      <p>
+        Explore low-stock notifications,
+        expiration reminders, and inventory
+        trends to help managers anticipate
+        purchasing needs rather than relying
+        entirely on manual checks.
+      </p>
+
+    </article>
+
+  </div>
+
+
+  <!-- FINAL THOUGHT -->
+
+  <div class="vals-final-thought">
+
+    <p class="vals-reflection-label">
+      ONE LAST THOUGHT
+    </p>
+
+    <h3>
+      The best tools fit into the way
+      people work, not the other way around.
+    </h3>
+
+    <p>
+      This project encouraged me to approach
+      design as more than creating individual
+      interfaces. It is also about understanding
+      the systems people work within and making
+      those systems easier to navigate.
+    </p>
+
+    <span class="vals-signature">
+      Sylvia ♡
+    </span>
+
+  </div>
+
+</section>
+
+  </main>
+
+<!-- =================================
+     CASE STUDY FOOTER
+================================= -->
+
+<footer class="vals-footer">
+
+  <div class="vals-footer-content">
+
+    <p class="vals-footer-label">
+      THANKS FOR READING!
+    </p>
+
+    <h2>There's more to explore.</h2>
+
+    <p class="vals-footer-description">
+      Take a look at how I approach
+      other design challenges.
+    </p>
+
+    <div class="vals-footer-navigation">
+
+      <a href="index.html#works"
+         class="vals-footer-back">
+
+        ← Back to All Projects
+
+      </a>
+
+      <a href="healthcare.html"
+         class="vals-footer-next">
+
+        <span>EXPLORE ANOTHER PROJECT</span>
+
+        <strong>Healthcare UX ↗</strong>
+
+      </a>
+
+    </div>
+
+  </div>
+
+  <div class="vals-footer-bottom">
+
+    <span>Designed & coded by Sylvia Tsai</span>
+
+    <a href="#vals-top">Back to top ↑</a>
+
+  </div>
+
+</footer>
+
+</body>
+</html>
+
+

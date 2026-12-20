@@ -1,0 +1,2832 @@
+
+/* =================================
+   VAL'S VEGAN KITCHEN
+   Color & Typography
+================================= */
+
+.vals-page {
+  --vals-cream: #FFF8E9;
+  --vals-butter: #F6D975;
+  --vals-tomato: #B83227;
+  --vals-cobalt: #2847BA;
+  --vals-espresso: #352B27;
+
+  /* Override shared case study colors */
+  --cream: var(--vals-cream);
+  --forest: var(--vals-espresso);
+  --orange: var(--vals-tomato);
+  --sage: var(--vals-butter);
+  --text: var(--vals-espresso);
+
+  background: var(--vals-cream);
+  color: var(--vals-espresso);
+}
+
+
+/* =================================
+   Hero Introduction
+================================= */
+
+.vals-hero .case-nav {
+  margin-bottom: 80px;
+}
+
+.vals-hero-intro {
+  margin-bottom: 55px;
+}
+
+.vals-hero .vals-hero-title {
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(42px, 6.5vw, 92px);
+  font-weight: 700;
+  line-height: 1.06;
+  letter-spacing: -0.055em;
+  color: var(--vals-tomato);
+  max-width: 1000px;
+  margin: 24px 0 32px;
+}
+
+.vals-hero-title span {
+  display: block;
+}
+
+.vals-project-name {
+  font-size: clamp(22px, 3vw, 30px);
+  font-weight: 500;
+  letter-spacing: -0.5px;
+  margin: 0 0 14px;
+}
+
+.vals-hero .case-description {
+  max-width: 620px;
+  color: #746158;
+  margin-bottom: 28px;
+}
+
+
+/* =================================
+   Prototype Link
+================================= */
+
+.vals-prototype-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 13px 24px;
+
+  background: var(--vals-tomato);
+  color: #FFFFFF;
+
+  border-radius: 100px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+
+  transition: background 0.25s ease,
+              transform 0.25s ease;
+}
+
+.vals-prototype-link:hover {
+  background: #92271F;
+  transform: translateY(-3px);
+}
+
+
+/* =================================
+   Hero Visual
+================================= */
+
+.vals-hero-visual {
+  position: relative;
+  overflow: hidden;
+
+  background-color: var(--vals-butter);
+
+  background-image:
+    linear-gradient(
+      rgba(184, 50, 39, 0.08) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(184, 50, 39, 0.08) 1px,
+      transparent 1px
+    );
+
+  background-size: 32px 32px;
+
+  border-radius: 20px;
+  padding: 28px 35px;
+}
+
+.vals-visual-header,
+.vals-visual-footer {
+  display: flex;
+  justify-content: space-between;
+
+  color: var(--vals-tomato);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+
+/* =================================
+   Phone Mockups
+================================= */
+
+.vals-hero-mockups {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+
+  padding: 55px 0;
+}
+
+.vals-phone-placeholder {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 24%;
+  max-width: 245px;
+  aspect-ratio: 9 / 19;
+
+  background: #FFFFFF;
+  border: 6px solid var(--vals-espresso);
+  border-radius: 28px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  box-shadow: 0 15px 30px
+    rgba(53, 43, 39, 0.15);
+}
+
+.vals-phone-placeholder:first-child {
+  transform: rotate(-7deg);
+}
+
+.vals-phone-placeholder:nth-child(2) {
+  transform: translateY(-12px);
+}
+
+.vals-phone-placeholder:last-child {
+  transform: rotate(7deg);
+}
+
+
+/* =================================
+   Project Details
+================================= */
+
+.vals-page .case-details {
+  border-color: #DFD1BF;
+}
+
+.vals-page .case-details h3 {
+  color: var(--vals-tomato);
+}
+
+
+/* =================================
+   Responsive
+================================= */
+
+@media (max-width: 700px) {
+
+  .vals-hero .case-nav {
+    margin-bottom: 50px;
+  }
+
+  .vals-hero-intro {
+    margin-bottom: 35px;
+  }
+
+  .vals-hero-visual {
+    padding: 20px 15px;
+  }
+
+  .vals-hero-mockups {
+    gap: 10px;
+    padding: 40px 0;
+  }
+
+  .vals-phone-placeholder {
+    width: 29%;
+    border-width: 3px;
+    border-radius: 15px;
+    font-size: 10px;
+    text-align: center;
+  }
+
+  .vals-visual-header,
+  .vals-visual-footer {
+    font-size: 8px;
+    letter-spacing: 0.5px;
+  }
+
+}
+
+/* =================================
+   01. PROJECT OVERVIEW
+================================= */
+
+.vals-overview .vals-section-title {
+  max-width: 950px;
+
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(32px, 4.5vw, 58px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-espresso);
+  margin: 0 0 40px;
+}
+
+.vals-overview-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: start;
+  gap: 80px;
+
+  border-top: 1px solid var(--vals-tomato);
+  padding-top: 45px;
+}
+
+
+/* =================================
+   Project Background
+================================= */
+
+.vals-overview-story h3 {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+
+  color: var(--vals-espresso);
+  margin: 0 0 24px;
+}
+
+.vals-overview-story p {
+  font-size: 17px;
+  line-height: 1.8;
+
+  color: #746158;
+  margin: 0 0 20px;
+}
+
+
+/* =================================
+   Image Placeholder
+================================= */
+
+.vals-context-image {
+  margin: 35px 0 0;
+}
+
+.vals-image-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  aspect-ratio: 4 / 3;
+
+  background: #EFE5D5;
+  border: 1px dashed #CAB9A5;
+
+  color: #998679;
+  font-size: 14px;
+}
+
+.vals-context-image figcaption {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #746158;
+  margin-top: 12px;
+}
+
+
+/* =================================
+   Design Goals
+   Editorial Layout
+================================= */
+
+.vals-design-goals {
+  display: flex;
+  flex-direction: column;
+}
+
+.vals-goals-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+
+  color: var(--vals-tomato);
+  margin: 0 0 25px;
+}
+
+.vals-goal-item {
+  display: grid;
+  grid-template-columns: 30px 1fr;
+  gap: 20px;
+
+  border-top: 1px solid #C8B6A2;
+  padding: 32px 0 38px;
+}
+
+.vals-goal-item:last-child {
+  border-bottom: 1px solid #C8B6A2;
+}
+
+.vals-goal-number {
+  font-size: 14px;
+  font-weight: 500;
+
+  color: var(--vals-tomato);
+  padding-top: 7px;
+}
+
+.vals-goal-item h3 {
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(24px, 2.8vw, 34px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-espresso);
+  margin: 0 0 14px;
+}
+
+.vals-goal-item p {
+  font-size: 16px;
+  line-height: 1.7;
+
+  color: #746158;
+  margin: 0;
+}
+
+
+/* =================================
+   Design Challenge
+================================= */
+
+.vals-challenge {
+  margin-top: 85px;
+  padding: 45px 0 50px;
+
+  border-top: 2px solid var(--vals-tomato);
+  border-bottom: 2px solid var(--vals-tomato);
+}
+
+.vals-challenge-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+
+  color: var(--vals-tomato);
+  margin: 0 0 22px;
+}
+
+.vals-challenge h3 {
+  max-width: 950px;
+
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(28px, 4vw, 52px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-tomato);
+  margin: 0;
+}
+
+
+/* =================================
+   Responsive
+================================= */
+
+@media (max-width: 800px) {
+
+  .vals-overview-grid {
+    grid-template-columns: 1fr;
+    gap: 45px;
+    padding-top: 30px;
+  }
+
+  .vals-overview .vals-section-title {
+    margin-bottom: 28px;
+  }
+
+  .vals-overview-story p {
+    font-size: 16px;
+  }
+
+  .vals-goal-item {
+    grid-template-columns: 25px 1fr;
+    gap: 15px;
+    padding: 25px 0 30px;
+  }
+
+  .vals-challenge {
+    margin-top: 50px;
+    padding: 35px 0;
+  }
+
+}
+
+/* =================================
+   02. RESEARCH & DISCOVERY
+================================= */
+
+.vals-research .vals-section-title {
+  max-width: 950px;
+
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(32px, 4.5vw, 58px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-espresso);
+  margin: 0 0 24px;
+}
+
+.vals-research-intro {
+  max-width: 740px;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #746158;
+}
+
+
+/* =================================
+   Research Labels
+================================= */
+
+.vals-research-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+
+  color: var(--vals-cobalt);
+  margin: 0 0 20px;
+}
+
+
+/* =================================
+   Initial Uncertainties
+================================= */
+
+.vals-uncertainties {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  align-items: start;
+  gap: 80px;
+
+  border-top: 1px solid #C8B6A2;
+  margin-top: 45px;
+  padding-top: 45px;
+}
+
+.vals-uncertainties-intro h3 {
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(28px, 3.5vw, 42px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-cobalt);
+  margin: 0 0 24px;
+}
+
+.vals-uncertainties-intro > p:not(.vals-research-label) {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #746158;
+  margin: 0 0 20px;
+}
+
+
+/* RESEARCH QUESTIONS */
+
+.vals-research-questions {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.vals-research-questions li {
+  display: grid;
+  grid-template-columns: 30px 1fr;
+  align-items: start;
+  gap: 18px;
+
+  padding: 22px 0;
+  border-bottom: 1px solid #C8B6A2;
+}
+
+.vals-research-questions li:first-child {
+  padding-top: 0;
+}
+
+.vals-research-questions li span {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--vals-cobalt);
+  padding-top: 3px;
+}
+
+.vals-research-questions li p {
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--vals-espresso);
+  margin: 0;
+}
+
+
+/* =================================
+   Competitive Analysis
+================================= */
+
+.vals-competitive {
+  margin-top: 100px;
+}
+
+.vals-competitive h3 {
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(28px, 3.5vw, 42px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-espresso);
+  margin: 0 0 24px;
+}
+
+.vals-competitive-intro {
+  max-width: 760px;
+  font-size: 17px;
+  line-height: 1.8;
+  color: #746158;
+  margin: 0 0 35px;
+}
+
+
+/* =================================
+   Competitive Analysis Table
+================================= */
+
+.vals-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.vals-competitive-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  text-align: left;
+}
+
+.vals-competitive-table thead {
+  border-top: 2px solid var(--vals-cobalt);
+  border-bottom: 1px solid var(--vals-cobalt);
+}
+
+.vals-competitive-table thead th {
+  padding: 18px 20px 18px 0;
+
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+
+  color: var(--vals-cobalt);
+}
+
+.vals-competitive-table thead th:first-child {
+  width: 20%;
+}
+
+.vals-competitive-table tbody tr {
+  border-bottom: 1px solid #C8B6A2;
+}
+
+.vals-competitive-table tbody th {
+  padding: 28px 25px 28px 0;
+  vertical-align: top;
+
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--vals-espresso);
+}
+
+.vals-competitive-table td {
+  padding: 28px 25px 28px 0;
+  vertical-align: top;
+
+  font-size: 15px;
+  line-height: 1.7;
+  color: #746158;
+}
+
+.vals-competitive-table td:last-child {
+  padding-right: 0;
+}
+
+
+/* =================================
+   Competitive Analysis Image
+================================= */
+
+.vals-competitive-figure {
+  margin: 40px 0 0;
+}
+
+.vals-competitive-figure .vals-image-placeholder {
+  aspect-ratio: 16 / 8;
+}
+
+.vals-competitive-figure figcaption {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #746158;
+  margin-top: 12px;
+}
+
+
+/* =================================
+   Research Takeaway
+================================= */
+
+.vals-research-takeaway {
+  border-top: 2px solid var(--vals-cobalt);
+
+  margin-top: 75px;
+  padding-top: 40px;
+}
+
+.vals-research-takeaway h3 {
+  max-width: 900px;
+
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(28px, 4vw, 50px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-cobalt);
+  margin: 0 0 25px;
+}
+
+.vals-research-takeaway > p:not(.vals-research-label) {
+  max-width: 760px;
+  font-size: 17px;
+  line-height: 1.8;
+  color: #746158;
+}
+
+
+/* =================================
+   Responsive
+================================= */
+
+@media (max-width: 800px) {
+
+  .vals-uncertainties {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding-top: 30px;
+  }
+
+  .vals-research-questions li {
+    gap: 12px;
+    padding: 20px 0;
+  }
+
+  .vals-research-questions li p {
+    font-size: 16px;
+  }
+
+  .vals-competitive {
+    margin-top: 65px;
+  }
+
+  .vals-competitive-table {
+    min-width: 620px;
+  }
+
+  .vals-research-takeaway {
+    margin-top: 50px;
+    padding-top: 30px;
+  }
+
+}
+
+/* =================================
+   03. INFORMATION ARCHITECTURE
+================================= */
+
+.vals-architecture .vals-section-title {
+  max-width: 950px;
+
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(32px, 4.5vw, 58px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-espresso);
+  margin: 0 0 25px;
+}
+
+.vals-architecture-intro {
+  max-width: 760px;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #746158;
+}
+
+
+/* =================================
+   Architecture Subsections
+================================= */
+
+.vals-architecture-block {
+  margin-top: 85px;
+  padding-top: 40px;
+
+  border-top: 1px solid #C8B6A2;
+}
+
+.vals-architecture-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+
+  color: var(--vals-cobalt);
+  margin: 0 0 20px;
+}
+
+.vals-architecture-block h3 {
+  max-width: 850px;
+
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(28px, 3.5vw, 42px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-espresso);
+  margin: 0 0 25px;
+}
+
+.vals-architecture-description {
+  max-width: 760px;
+
+  font-size: 17px;
+  line-height: 1.8;
+  color: #746158;
+
+  margin: 0 0 18px;
+}
+
+
+/* =================================
+   Data Structure Description
+================================= */
+
+.vals-data-description {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+
+.vals-data-description p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #746158;
+  margin: 0;
+}
+
+
+/* =================================
+   Architecture Images
+================================= */
+
+.vals-architecture-figure {
+  margin: 35px 0 0;
+}
+
+.vals-architecture-figure .vals-image-placeholder {
+  aspect-ratio: 16 / 8;
+  padding: 20px;
+  text-align: center;
+}
+
+.vals-architecture-figure figcaption {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #746158;
+  margin-top: 12px;
+}
+
+
+/* =================================
+   Data Relationships
+================================= */
+
+.vals-data-relationships {
+  display: grid;
+  grid-template-columns: 1fr 2.4fr;
+  align-items: center;
+  gap: 55px;
+
+  margin-top: 55px;
+  padding: 35px 0;
+
+  border-top: 1px solid var(--vals-cobalt);
+  border-bottom: 1px solid var(--vals-cobalt);
+}
+
+.vals-data-main > span {
+  display: block;
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+
+  color: var(--vals-cobalt);
+  margin-bottom: 12px;
+}
+
+.vals-data-main h4 {
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-cobalt);
+  margin: 0;
+}
+
+.vals-data-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px 40px;
+}
+
+.vals-data-fields > div {
+  border-left: 1px solid #C8B6A2;
+  padding-left: 22px;
+}
+
+.vals-data-fields span {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--vals-cobalt);
+}
+
+.vals-data-fields h4 {
+  font-size: 21px;
+  font-weight: 600;
+  color: var(--vals-espresso);
+  margin: 8px 0 5px;
+}
+
+.vals-data-fields p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #746158;
+  margin: 0;
+}
+
+
+/* =================================
+   Information Architecture Principle
+================================= */
+
+.vals-ia-principle {
+  background: var(--vals-cobalt);
+
+  margin-top: 50px;
+  padding: clamp(30px, 5vw, 60px);
+}
+
+.vals-ia-principle p {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+
+  color: #D5DFFF;
+  margin: 0 0 24px;
+}
+
+.vals-ia-principle h4 {
+  max-width: 850px;
+
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(28px, 4vw, 48px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+
+  color: #FFFFFF;
+  margin: 0;
+}
+
+
+/* =================================
+   User Workflow Index
+================================= */
+
+.vals-workflow-index {
+  margin-top: 40px;
+  border-top: 2px solid var(--vals-tomato);
+}
+
+.vals-workflow-row {
+  display: grid;
+  grid-template-columns: 45px 1fr 1.2fr;
+  align-items: start;
+  gap: 25px;
+
+  padding: 28px 0;
+  border-bottom: 1px solid #C8B6A2;
+}
+
+.vals-workflow-row > span {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--vals-tomato);
+  padding-top: 5px;
+}
+
+.vals-workflow-row h4 {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.5px;
+
+  color: var(--vals-espresso);
+  margin: 0;
+}
+
+.vals-workflow-row p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #746158;
+  margin: 0;
+}
+
+
+/* =================================
+   Chapter Transition
+================================= */
+
+.vals-architecture-transition {
+  max-width: 850px;
+
+  margin-top: 65px;
+  padding-left: 25px;
+  border-left: 3px solid var(--vals-tomato);
+}
+
+.vals-architecture-transition p {
+  font-size: clamp(18px, 2.2vw, 23px);
+  font-weight: 500;
+  line-height: 1.6;
+
+  color: var(--vals-espresso);
+  margin: 0;
+}
+
+
+/* =================================
+   Responsive
+================================= */
+
+@media (max-width: 800px) {
+
+  .vals-architecture-block {
+    margin-top: 60px;
+    padding-top: 30px;
+  }
+
+  .vals-data-description {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .vals-data-relationships {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .vals-data-fields {
+    gap: 25px 20px;
+  }
+
+  .vals-data-fields > div {
+    padding-left: 15px;
+  }
+
+  .vals-workflow-row {
+    grid-template-columns: 25px 1fr;
+    gap: 10px 15px;
+    padding: 22px 0;
+  }
+
+  .vals-workflow-row p {
+    grid-column: 2;
+  }
+
+  .vals-workflow-row h4 {
+    font-size: 20px;
+  }
+
+  .vals-architecture-transition {
+    margin-top: 45px;
+  }
+
+}
+
+/* =================================
+   04. INITIAL DESIGN
+================================= */
+
+.vals-initial-design .vals-section-title {
+  max-width: 950px;
+
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(32px, 4.5vw, 58px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-espresso);
+  margin: 0 0 25px;
+}
+
+.vals-initial-intro {
+  max-width: 760px;
+
+  font-size: 18px;
+  line-height: 1.8;
+  color: #746158;
+}
+
+
+/* =================================
+   Initial Prototype Showcase
+================================= */
+
+.vals-initial-figure {
+  margin: 45px 0 0;
+}
+
+.vals-initial-showcase {
+  background: var(--vals-butter);
+  padding: clamp(22px, 4vw, 45px);
+}
+
+.vals-showcase-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+
+  color: var(--vals-espresso);
+}
+
+
+/* PHONE SHOWCASE */
+
+.vals-initial-screens {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+  gap: 25px;
+
+  margin-top: 45px;
+}
+
+.vals-initial-screen {
+  min-width: 0;
+}
+
+.vals-initial-phone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  aspect-ratio: 9 / 19;
+
+  background: #FFFEFA;
+  border: 5px solid var(--vals-espresso);
+  border-radius: 24px;
+
+  font-size: 13px;
+  color: #998679;
+  text-align: center;
+
+  padding: 10px;
+}
+
+.vals-initial-screen > p {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+
+  color: var(--vals-espresso);
+  margin: 20px 0 0;
+}
+
+.vals-initial-figure figcaption {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #746158;
+
+  margin-top: 14px;
+}
+
+
+/* =================================
+   Early Design Decisions
+================================= */
+
+.vals-initial-decisions {
+  margin-top: 85px;
+}
+
+.vals-initial-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+
+  color: var(--vals-tomato);
+  margin: 0 0 20px;
+}
+
+.vals-initial-decisions > h3 {
+  max-width: 850px;
+
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(28px, 3.5vw, 42px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-espresso);
+  margin: 0 0 35px;
+}
+
+
+/* DESIGN DECISION ROWS */
+
+.vals-initial-decision {
+  display: grid;
+  grid-template-columns: 40px 0.85fr 1.15fr;
+  align-items: start;
+  gap: 30px;
+
+  padding: 35px 0;
+  border-top: 1px solid #C8B6A2;
+}
+
+.vals-initial-decision:last-child {
+  border-bottom: 1px solid #C8B6A2;
+}
+
+.vals-decision-number {
+  font-size: 13px;
+  font-weight: 600;
+
+  color: var(--vals-tomato);
+  padding-top: 6px;
+}
+
+.vals-initial-decision h4 {
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(23px, 2.7vw, 32px);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.035em;
+
+  color: var(--vals-espresso);
+  margin: 0;
+}
+
+.vals-initial-decision p {
+  font-size: 16px;
+  line-height: 1.75;
+
+  color: #746158;
+  margin: 0 0 15px;
+}
+
+.vals-initial-decision p:last-child {
+  margin-bottom: 0;
+}
+
+
+/* =================================
+   Transition to Usability Testing
+================================= */
+
+.vals-initial-transition {
+  margin-top: 85px;
+  padding-top: 45px;
+
+  border-top: 2px solid var(--vals-tomato);
+}
+
+.vals-initial-transition h3 {
+  max-width: 950px;
+
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(30px, 4vw, 52px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-tomato);
+  margin: 0 0 30px;
+}
+
+.vals-initial-transition > p:not(.vals-initial-label) {
+  max-width: 740px;
+
+  font-size: 17px;
+  line-height: 1.8;
+
+  color: #746158;
+  margin: 0 0 18px;
+}
+
+
+/* =================================
+   Responsive
+================================= */
+
+@media (max-width: 800px) {
+
+  .vals-initial-screens {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px 20px;
+    margin-top: 30px;
+  }
+
+  .vals-initial-phone {
+    border-width: 4px;
+    border-radius: 18px;
+  }
+
+  .vals-showcase-heading {
+    font-size: 10px;
+    letter-spacing: 0.8px;
+  }
+
+  .vals-initial-decisions {
+    margin-top: 60px;
+  }
+
+  .vals-initial-decision {
+    grid-template-columns: 25px 1fr;
+    gap: 15px;
+    padding: 28px 0;
+  }
+
+  .vals-initial-decision > div {
+    grid-column: 2;
+  }
+
+  .vals-initial-transition {
+    margin-top: 60px;
+    padding-top: 30px;
+  }
+
+}
+
+@media (max-width: 400px) {
+
+  .vals-initial-screens {
+    gap: 25px 12px;
+  }
+
+  .vals-initial-phone {
+    font-size: 10px;
+    border-width: 3px;
+  }
+
+  .vals-initial-screen > p {
+    font-size: 11px;
+  }
+
+}
+
+/* =================================
+   05. USABILITY TESTING & ITERATION
+================================= */
+
+.vals-testing .vals-section-title {
+  max-width: 1000px;
+
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(32px, 4.5vw, 58px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-espresso);
+  margin: 0 0 25px;
+}
+
+.vals-testing-intro,
+.vals-testing-description {
+  max-width: 760px;
+
+  font-size: 17px;
+  line-height: 1.8;
+  color: #746158;
+
+  margin: 0 0 25px;
+}
+
+.vals-testing-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+
+  color: var(--vals-cobalt);
+  margin: 0 0 22px;
+}
+
+
+/* =================================
+   Testing Methodology
+================================= */
+
+.vals-testing-method {
+  margin-top: 55px;
+  padding-top: 35px;
+
+  border-top: 2px solid var(--vals-cobalt);
+}
+
+.vals-method-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 70px;
+}
+
+.vals-method-column > span {
+  display: block;
+
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+
+  color: var(--vals-cobalt);
+  margin-bottom: 15px;
+}
+
+.vals-method-column h3 {
+  font-size: clamp(28px, 3vw, 42px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-espresso);
+  margin: 0 0 25px;
+}
+
+.vals-method-column p {
+  font-size: 16px;
+  line-height: 1.8;
+
+  color: #746158;
+  margin: 0 0 18px;
+}
+
+
+/* =================================
+   Testing Tasks
+================================= */
+
+.vals-test-tasks {
+  margin-top: 45px;
+
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 60px;
+
+  border-top: 1px solid #C8B6A2;
+  padding-top: 35px;
+}
+
+.vals-test-tasks h3 {
+  font-size: clamp(24px, 3vw, 34px);
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.03em;
+
+  color: var(--vals-espresso);
+  margin: 0;
+}
+
+.vals-test-tasks ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.vals-test-tasks li {
+  display: grid;
+  grid-template-columns: 30px 1fr;
+  gap: 15px;
+
+  padding: 18px 0;
+  border-bottom: 1px solid #C8B6A2;
+
+  font-size: 16px;
+  color: var(--vals-espresso);
+}
+
+.vals-test-tasks li:first-child {
+  padding-top: 0;
+}
+
+.vals-test-tasks li span {
+  color: var(--vals-cobalt);
+  font-size: 13px;
+  font-weight: 600;
+  padding-top: 3px;
+}
+
+
+/* =================================
+   Testing Documentation
+================================= */
+
+.vals-testing-figure {
+  margin: 45px 0 0;
+}
+
+.vals-testing-figure .vals-image-placeholder {
+  aspect-ratio: 16 / 7;
+  text-align: center;
+  padding: 20px;
+}
+
+.vals-testing-figure figcaption {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #746158;
+  margin-top: 12px;
+}
+
+
+/* =================================
+   Testing Findings
+================================= */
+
+.vals-testing-findings {
+  margin-top: 90px;
+}
+
+.vals-testing-findings > h3,
+.vals-redesign > h3,
+.vals-redesign-tradeoff > h3 {
+  max-width: 850px;
+
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-espresso);
+  margin: 0 0 25px;
+}
+
+.vals-finding-row {
+  display: grid;
+  grid-template-columns: 35px 0.9fr 1.1fr;
+  align-items: start;
+  gap: 30px;
+
+  padding: 30px 0;
+  border-top: 1px solid #C8B6A2;
+}
+
+.vals-finding-row:last-child {
+  border-bottom: 1px solid #C8B6A2;
+}
+
+.vals-finding-number {
+  font-size: 13px;
+  font-weight: 600;
+
+  color: var(--vals-cobalt);
+  padding-top: 5px;
+}
+
+.vals-finding-row h4 {
+  font-size: clamp(22px, 2.5vw, 29px);
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.03em;
+
+  color: var(--vals-espresso);
+  margin: 0;
+}
+
+.vals-finding-row p {
+  font-size: 16px;
+  line-height: 1.75;
+
+  color: #746158;
+  margin: 0;
+}
+
+
+/* =================================
+   Key Insight
+================================= */
+
+.vals-testing-insight {
+  margin-top: 80px;
+  padding: 45px 0;
+
+  border-top: 2px solid var(--vals-tomato);
+  border-bottom: 2px solid var(--vals-tomato);
+}
+
+.vals-testing-insight > p {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+
+  color: var(--vals-tomato);
+  margin: 0 0 25px;
+}
+
+.vals-testing-insight h3 {
+  max-width: 950px;
+
+  font-size: clamp(32px, 4.5vw, 58px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.045em;
+
+  color: var(--vals-tomato);
+  margin: 0 0 35px;
+}
+
+.vals-insight-explanation {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 50px;
+}
+
+.vals-insight-explanation p {
+  font-size: 16px;
+  line-height: 1.8;
+
+  color: #746158;
+  margin: 0;
+}
+
+
+/* =================================
+   Redesign Comparison
+================================= */
+
+.vals-redesign {
+  margin-top: 90px;
+}
+
+.vals-redesign-comparison {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 35px;
+
+  margin-top: 50px;
+}
+
+.vals-redesign-version {
+  min-width: 0;
+}
+
+.vals-version-heading {
+  border-top: 2px solid var(--vals-cobalt);
+  padding-top: 20px;
+  margin-bottom: 25px;
+}
+
+.vals-version-heading span {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+
+  color: var(--vals-cobalt);
+}
+
+.vals-version-heading h4 {
+  font-size: clamp(22px, 2.5vw, 30px);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-espresso);
+  margin: 12px 0 0;
+}
+
+
+/* PHONE PLACEHOLDERS */
+
+.vals-redesign-phone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 90%;
+  max-width: 260px;
+  aspect-ratio: 9 / 19;
+
+  margin: 0 auto;
+
+  background: #FFFEFA;
+  border: 5px solid var(--vals-espresso);
+  border-radius: 24px;
+
+  font-size: 13px;
+  text-align: center;
+  color: #998679;
+
+  padding: 15px;
+}
+
+
+/* VERSION DESCRIPTION */
+
+.vals-version-copy {
+  margin-top: 32px;
+}
+
+.vals-version-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+
+  color: var(--vals-cobalt);
+  margin: 0 0 15px;
+}
+
+.vals-version-copy h5 {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.03em;
+
+  color: var(--vals-espresso);
+  margin: 0 0 15px;
+}
+
+.vals-version-copy > p:not(.vals-version-label) {
+  font-size: 15px;
+  line-height: 1.75;
+
+  color: #746158;
+  margin: 0;
+}
+
+
+/* DESIGN ANNOTATIONS */
+
+.vals-version-annotation {
+  margin-top: 25px;
+  padding: 18px 0 18px 15px;
+
+  border-left: 2px solid var(--vals-tomato);
+}
+
+.vals-version-annotation span {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+
+  color: var(--vals-tomato);
+}
+
+.vals-version-annotation p {
+  font-size: 14px;
+  line-height: 1.75;
+
+  color: #746158;
+  margin: 10px 0 0;
+}
+
+
+/* =================================
+   Design Trade-off
+================================= */
+
+.vals-redesign-tradeoff {
+  margin-top: 100px;
+  padding-top: 40px;
+
+  border-top: 1px solid #C8B6A2;
+}
+
+.vals-tradeoff-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 60px;
+
+  margin-top: 40px;
+}
+
+.vals-tradeoff-column {
+  border-top: 2px solid var(--vals-tomato);
+  padding-top: 25px;
+}
+
+.vals-tradeoff-column:last-child {
+  border-color: var(--vals-cobalt);
+}
+
+.vals-tradeoff-column > span {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+
+  color: var(--vals-tomato);
+}
+
+.vals-tradeoff-column:last-child > span {
+  color: var(--vals-cobalt);
+}
+
+.vals-tradeoff-column h4 {
+  font-size: clamp(25px, 3vw, 36px);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-espresso);
+  margin: 18px 0 22px;
+}
+
+.vals-tradeoff-column p,
+.vals-tradeoff-column li {
+  font-size: 16px;
+  line-height: 1.8;
+
+  color: #746158;
+}
+
+.vals-tradeoff-column ul {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.vals-tradeoff-column li {
+  margin-bottom: 10px;
+}
+
+
+/* =================================
+   Testing Conclusion
+================================= */
+
+.vals-testing-conclusion {
+  margin-top: 70px;
+  padding-top: 35px;
+
+  border-top: 2px solid var(--vals-cobalt);
+}
+
+.vals-testing-conclusion h4 {
+  max-width: 900px;
+
+  font-size: clamp(28px, 4vw, 48px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-cobalt);
+  margin: 0 0 25px;
+}
+
+.vals-testing-conclusion p {
+  max-width: 760px;
+
+  font-size: 17px;
+  line-height: 1.8;
+
+  color: #746158;
+  margin: 0 0 18px;
+}
+
+
+/* =================================
+   Responsive
+================================= */
+
+@media (max-width: 800px) {
+
+  .vals-method-grid,
+  .vals-test-tasks,
+  .vals-insight-explanation,
+  .vals-tradeoff-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .vals-testing-findings,
+  .vals-redesign,
+  .vals-redesign-tradeoff {
+    margin-top: 60px;
+  }
+
+  .vals-finding-row {
+    grid-template-columns: 25px 1fr;
+    gap: 12px 15px;
+    padding: 25px 0;
+  }
+
+  .vals-finding-row p {
+    grid-column: 2;
+  }
+
+  .vals-testing-insight {
+    margin-top: 50px;
+    padding: 30px 0;
+  }
+
+  .vals-redesign-comparison {
+    grid-template-columns: 1fr;
+    gap: 55px;
+    margin-top: 35px;
+  }
+
+  .vals-redesign-phone {
+    width: 65%;
+    max-width: 230px;
+  }
+
+  .vals-version-copy {
+    margin-top: 25px;
+  }
+
+  .vals-testing-conclusion {
+    margin-top: 50px;
+  }
+
+}
+
+/* =================================
+   06. FINAL SOLUTION
+================================= */
+
+.vals-final .vals-section-title {
+  max-width: 950px;
+
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(32px, 4.5vw, 58px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-espresso);
+  margin: 0 0 25px;
+}
+
+.vals-final-intro {
+  max-width: 760px;
+  font-size: 17px;
+  line-height: 1.8;
+  color: #746158;
+}
+
+
+/* =================================
+   Scenario Introduction
+================================= */
+
+.vals-scenario {
+  margin-top: 85px;
+}
+
+.vals-scenario-delivery {
+  --scenario-accent: var(--vals-tomato);
+}
+
+.vals-scenario-purchasing {
+  --scenario-accent: var(--vals-cobalt);
+}
+
+.vals-scenario-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  padding-top: 20px;
+  border-top: 2px solid var(--scenario-accent);
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: var(--scenario-accent);
+}
+
+.vals-scenario > h3 {
+  max-width: 950px;
+
+  font-size: clamp(36px, 5vw, 65px);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.05em;
+
+  color: var(--vals-espresso);
+  margin: 35px 0 25px;
+}
+
+.vals-scenario-context {
+  max-width: 740px;
+
+  font-size: 18px;
+  line-height: 1.8;
+  color: #746158;
+
+  margin: 0 0 35px;
+}
+
+
+/* =================================
+   Morning Delivery Showcase
+================================= */
+
+.vals-scenario-figure {
+  margin: 40px 0 0;
+}
+
+.vals-delivery-showcase {
+  background: var(--vals-butter);
+  padding: clamp(25px, 5vw, 60px);
+}
+
+.vals-scenario-screens {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1fr) auto
+    minmax(0, 1fr) auto
+    minmax(0, 1fr);
+
+  align-items: center;
+  gap: 20px;
+}
+
+.vals-scenario-screen {
+  min-width: 0;
+}
+
+.vals-final-phone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  max-width: 255px;
+  aspect-ratio: 9 / 19;
+
+  margin: 0 auto;
+  padding: 15px;
+
+  background: #FFFEFA;
+  border: 5px solid var(--vals-espresso);
+  border-radius: 25px;
+
+  color: #998679;
+  font-size: 13px;
+  text-align: center;
+}
+
+.vals-flow-arrow {
+  font-size: clamp(20px, 3vw, 36px);
+  color: var(--vals-tomato);
+  margin-bottom: 65px;
+}
+
+.vals-screen-label {
+  text-align: center;
+  margin-top: 22px;
+}
+
+.vals-screen-label span {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--vals-tomato);
+}
+
+.vals-screen-label h4 {
+  font-size: clamp(16px, 2vw, 23px);
+  font-weight: 600;
+  line-height: 1.3;
+
+  color: var(--vals-espresso);
+  margin: 8px 0 0;
+}
+
+.vals-final figcaption {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #746158;
+  margin-top: 12px;
+}
+
+
+/* =================================
+   Workflow Explanation
+================================= */
+
+.vals-scenario-explanation {
+  margin-top: 45px;
+}
+
+.vals-explanation-row {
+  display: grid;
+  grid-template-columns: 35px 0.8fr 1.2fr;
+  align-items: start;
+  gap: 30px;
+
+  padding: 30px 0;
+  border-top: 1px solid #C8B6A2;
+}
+
+.vals-explanation-row:last-child {
+  border-bottom: 1px solid #C8B6A2;
+}
+
+.vals-explanation-row > span {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--vals-tomato);
+  padding-top: 5px;
+}
+
+.vals-explanation-row h4 {
+  font-size: clamp(22px, 2.6vw, 30px);
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.03em;
+
+  color: var(--vals-espresso);
+  margin: 0;
+}
+
+.vals-explanation-row p {
+  font-size: 16px;
+  line-height: 1.8;
+
+  color: #746158;
+  margin: 0;
+}
+
+
+/* =================================
+   Update Reason Spotlight
+================================= */
+
+.vals-delivery-spotlight {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 70px;
+
+  margin-top: 75px;
+}
+
+.vals-final-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+
+  color: var(--scenario-accent, var(--vals-tomato));
+  margin: 0 0 20px;
+}
+
+.vals-spotlight-copy h4 {
+  font-size: clamp(28px, 3.5vw, 44px);
+  font-weight: 600;
+  line-height: 1.18;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-espresso);
+  margin: 0 0 25px;
+}
+
+.vals-spotlight-copy > p:not(.vals-final-label) {
+  font-size: 16px;
+  line-height: 1.8;
+
+  color: #746158;
+  margin: 0 0 18px;
+}
+
+.vals-spotlight-figure {
+  margin: 0;
+}
+
+.vals-spotlight-figure .vals-image-placeholder {
+  aspect-ratio: 4 / 3;
+  background: #F6E8D0;
+  padding: 15px;
+  text-align: center;
+}
+
+
+/* =================================
+   Weekly Purchasing
+================================= */
+
+.vals-scenario-purchasing {
+  margin-top: 110px;
+}
+
+.vals-purchasing-feature {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 80px;
+
+  margin-top: 55px;
+}
+
+.vals-purchasing-figure {
+  margin: 0;
+  min-width: 0;
+}
+
+.vals-purchasing-visual {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #E5EAF8;
+  padding: clamp(25px, 5vw, 55px);
+}
+
+.vals-purchasing-visual .vals-final-phone {
+  max-width: 245px;
+}
+
+.vals-purchasing-copy h4 {
+  font-size: clamp(28px, 4vw, 46px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-espresso);
+  margin: 0 0 25px;
+}
+
+.vals-purchasing-copy > p:not(.vals-final-label) {
+  font-size: 16px;
+  line-height: 1.8;
+
+  color: #746158;
+  margin: 0 0 20px;
+}
+
+
+/* REVERSED LAYOUT */
+
+.vals-purchasing-feature-reverse {
+  grid-template-columns: 1.1fr 0.9fr;
+  margin-top: 90px;
+}
+
+.vals-purchasing-feature-reverse .vals-purchasing-figure {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.vals-purchasing-feature-reverse .vals-purchasing-copy {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+
+/* =================================
+   Stock Calculation
+================================= */
+
+.vals-stock-calculation {
+  border-top: 1px solid var(--vals-cobalt);
+  border-bottom: 1px solid var(--vals-cobalt);
+
+  margin-top: 35px;
+  padding: 22px 0 28px;
+}
+
+.vals-calculation-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+
+  color: var(--vals-cobalt);
+  margin: 0 0 20px;
+}
+
+.vals-calculation-formula {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.vals-calculation-formula > div {
+  text-align: center;
+}
+
+.vals-calculation-formula strong {
+  display: block;
+
+  font-size: clamp(30px, 4vw, 52px);
+  font-weight: 600;
+  line-height: 1;
+
+  color: var(--vals-espresso);
+}
+
+.vals-calculation-formula > div > span {
+  display: block;
+
+  font-size: 11px;
+  line-height: 1.4;
+  color: #746158;
+
+  margin-top: 12px;
+}
+
+.vals-calculation-symbol {
+  font-size: 23px;
+  color: #A99B8C;
+  margin-bottom: 20px;
+}
+
+.vals-calculation-result strong,
+.vals-calculation-result > span {
+  color: var(--vals-cobalt) !important;
+}
+
+
+/* =================================
+   Final Design Summary
+================================= */
+
+.vals-final-summary {
+  margin-top: 100px;
+  padding: 45px 0;
+
+  border-top: 2px solid var(--vals-tomato);
+}
+
+.vals-final-summary h3 {
+  max-width: 950px;
+
+  font-size: clamp(32px, 4.5vw, 58px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-tomato);
+  margin: 0 0 30px;
+}
+
+.vals-final-summary > p:not(.vals-final-label) {
+  max-width: 760px;
+
+  font-size: 17px;
+  line-height: 1.8;
+  color: #746158;
+
+  margin: 0 0 30px;
+}
+
+
+/* =================================
+   Responsive
+================================= */
+
+@media (max-width: 800px) {
+
+  .vals-scenario {
+    margin-top: 60px;
+  }
+
+  .vals-scenario-meta {
+    font-size: 10px;
+    letter-spacing: 0.8px;
+  }
+
+  .vals-scenario-context {
+    font-size: 16px;
+  }
+
+  .vals-scenario-screens {
+    gap: 8px;
+  }
+
+  .vals-final-phone {
+    border-width: 3px;
+    border-radius: 15px;
+    font-size: 10px;
+    padding: 6px;
+  }
+
+  .vals-screen-label h4 {
+    font-size: 13px;
+  }
+
+  .vals-flow-arrow {
+    font-size: 16px;
+  }
+
+  .vals-explanation-row {
+    grid-template-columns: 25px 1fr;
+    gap: 12px 15px;
+    padding: 25px 0;
+  }
+
+  .vals-explanation-row p {
+    grid-column: 2;
+  }
+
+  .vals-delivery-spotlight,
+  .vals-purchasing-feature,
+  .vals-purchasing-feature-reverse {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    margin-top: 50px;
+  }
+
+  .vals-purchasing-feature-reverse .vals-purchasing-figure,
+  .vals-purchasing-feature-reverse .vals-purchasing-copy {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .vals-purchasing-visual .vals-final-phone {
+    max-width: 230px;
+    border-width: 4px;
+    border-radius: 22px;
+  }
+
+  .vals-final-summary {
+    margin-top: 60px;
+    padding-top: 30px;
+  }
+
+}
+
+/* =================================
+   07. REFLECTION & NEXT STEPS
+================================= */
+
+.vals-reflection .vals-section-title {
+  max-width: 950px;
+
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(32px, 4.5vw, 58px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-espresso);
+  margin: 0 0 25px;
+}
+
+.vals-reflection-intro {
+  max-width: 760px;
+
+  font-size: 17px;
+  line-height: 1.8;
+  color: #746158;
+}
+
+.vals-reflection-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+
+  color: var(--vals-tomato);
+  margin: 0 0 22px;
+}
+
+
+/* =================================
+   Personal Learnings
+================================= */
+
+.vals-learnings {
+  display: grid;
+  grid-template-columns: 0.75fr 1.25fr;
+  align-items: start;
+  gap: 85px;
+
+  margin-top: 55px;
+  padding-top: 40px;
+  border-top: 1px solid #C8B6A2;
+}
+
+.vals-learnings-heading h3 {
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-espresso);
+  margin: 0;
+}
+
+.vals-learning-item {
+  padding: 35px 0;
+  border-bottom: 1px solid #C8B6A2;
+}
+
+.vals-learning-item:first-child {
+  padding-top: 0;
+}
+
+.vals-learning-item h4 {
+  font-size: clamp(25px, 3vw, 36px);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.035em;
+
+  color: var(--vals-tomato);
+  margin: 0 0 22px;
+}
+
+.vals-learning-item p {
+  font-size: 16px;
+  line-height: 1.8;
+
+  color: #746158;
+  margin: 0 0 15px;
+}
+
+.vals-learning-item p:last-child {
+  margin-bottom: 0;
+}
+
+
+/* =================================
+   Research Limitations
+================================= */
+
+.vals-reflection-limitations {
+  max-width: 850px;
+
+  margin-top: 85px;
+  padding-left: 30px;
+
+  border-left: 2px solid var(--vals-cobalt);
+}
+
+.vals-reflection-limitations .vals-reflection-label {
+  color: var(--vals-cobalt);
+}
+
+.vals-reflection-limitations h3 {
+  font-size: clamp(28px, 3.5vw, 42px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-espresso);
+  margin: 0 0 25px;
+}
+
+.vals-reflection-limitations > p:not(.vals-reflection-label) {
+  font-size: 17px;
+  line-height: 1.8;
+
+  color: #746158;
+  margin: 0 0 18px;
+}
+
+
+/* =================================
+   Future Directions
+================================= */
+
+.vals-future {
+  margin-top: 90px;
+  padding-top: 40px;
+
+  border-top: 2px solid var(--vals-cobalt);
+}
+
+.vals-future .vals-reflection-label {
+  color: var(--vals-cobalt);
+}
+
+.vals-future > h3 {
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-espresso);
+  margin: 0 0 35px;
+}
+
+.vals-future-item {
+  display: grid;
+  grid-template-columns: 35px 0.9fr 1.1fr;
+  align-items: start;
+  gap: 30px;
+
+  padding: 30px 0;
+  border-top: 1px solid #C8B6A2;
+}
+
+.vals-future-item:last-child {
+  border-bottom: 1px solid #C8B6A2;
+}
+
+.vals-future-item > span {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--vals-cobalt);
+
+  padding-top: 5px;
+}
+
+.vals-future-item h4 {
+  font-size: clamp(22px, 2.5vw, 30px);
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.03em;
+
+  color: var(--vals-espresso);
+  margin: 0;
+}
+
+.vals-future-item p {
+  font-size: 16px;
+  line-height: 1.75;
+
+  color: #746158;
+  margin: 0;
+}
+
+
+/* =================================
+   Final Thought
+================================= */
+
+.vals-final-thought {
+  background: var(--vals-butter);
+
+  margin-top: 90px;
+  padding: clamp(30px, 6vw, 75px);
+}
+
+.vals-final-thought h3 {
+  max-width: 900px;
+
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(32px, 5vw, 68px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.05em;
+
+  color: var(--vals-tomato);
+  margin: 0 0 30px;
+}
+
+.vals-final-thought > p:not(.vals-reflection-label) {
+  max-width: 680px;
+
+  font-size: 17px;
+  line-height: 1.8;
+
+  color: var(--vals-espresso);
+  margin: 0;
+}
+
+.vals-signature {
+  display: block;
+
+  font-family: Georgia, serif;
+  font-size: 24px;
+  font-style: italic;
+
+  color: var(--vals-tomato);
+  margin-top: 35px;
+}
+
+
+/* =================================
+   Case Study Footer
+================================= */
+
+.vals-footer {
+  padding: 70px 6% 25px;
+  margin-top: 30px;
+
+  border-top: 1px solid #C8B6A2;
+}
+
+.vals-footer-content {
+  max-width: 1120px;
+  margin: 0 auto;
+
+  text-align: center;
+}
+
+.vals-footer-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+
+  color: var(--vals-tomato);
+  margin: 0 0 20px;
+}
+
+.vals-footer h2 {
+  font-size: clamp(35px, 5vw, 64px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+
+  color: var(--vals-espresso);
+  margin: 0 0 20px;
+}
+
+.vals-footer-description {
+  font-size: 17px;
+  line-height: 1.7;
+
+  color: #746158;
+  margin: 0;
+}
+
+
+/* FOOTER NAVIGATION */
+
+.vals-footer-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+
+  margin-top: 55px;
+  padding: 30px 0;
+
+  border-top: 1px solid #C8B6A2;
+  border-bottom: 1px solid #C8B6A2;
+}
+
+.vals-footer-navigation a {
+  color: var(--vals-tomato);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.vals-footer-navigation a:hover {
+  color: var(--vals-cobalt);
+}
+
+.vals-footer-back {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.vals-footer-next {
+  text-align: right;
+}
+
+.vals-footer-next span {
+  display: block;
+
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+
+  margin-bottom: 8px;
+}
+
+.vals-footer-next strong {
+  font-size: 25px;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+
+/* FOOTER BOTTOM */
+
+.vals-footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+
+  max-width: 1120px;
+  margin: 25px auto 0;
+
+  font-size: 12px;
+  color: #746158;
+}
+
+.vals-footer-bottom a {
+  color: var(--vals-tomato);
+  text-decoration: none;
+}
+
+
+/* =================================
+   Responsive
+================================= */
+
+@media (max-width: 800px) {
+
+  .vals-learnings {
+    grid-template-columns: 1fr;
+    gap: 35px;
+
+    margin-top: 40px;
+    padding-top: 30px;
+  }
+
+  .vals-learning-item {
+    padding: 25px 0;
+  }
+
+  .vals-reflection-limitations {
+    margin-top: 55px;
+    padding-left: 20px;
+  }
+
+  .vals-future {
+    margin-top: 60px;
+    padding-top: 30px;
+  }
+
+  .vals-future-item {
+    grid-template-columns: 25px 1fr;
+    gap: 12px 15px;
+
+    padding: 25px 0;
+  }
+
+  .vals-future-item p {
+    grid-column: 2;
+  }
+
+  .vals-final-thought {
+    margin-top: 60px;
+  }
+
+  .vals-footer {
+    padding-top: 50px;
+  }
+
+  .vals-footer-navigation {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 25px;
+
+    margin-top: 35px;
+  }
+
+  .vals-footer-back {
+    text-align: left;
+  }
+
+  .vals-footer-next strong {
+    font-size: 23px;
+  }
+
+  .vals-footer-bottom {
+    flex-wrap: wrap;
+  }
+
+}
